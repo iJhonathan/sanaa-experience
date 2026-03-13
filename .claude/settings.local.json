@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(echo \"y\" | npm create vite@latest . -- --template react 2>&1)",
+      "Bash(printf 'y\\\\n' | npm create vite@latest . -- --template react 2>&1)",
+      "Bash(npm create:*)",
+      "Bash(echo \"y\" | npx create-vite@latest . --template react 2>&1 || echo \"EXIT:$?\")",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(timeout 20 npm run dev 2>&1 || true)",
+      "Bash(npx vite:*)"
+    ]
+  }
+}
